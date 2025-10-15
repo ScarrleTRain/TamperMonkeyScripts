@@ -7,8 +7,8 @@
 // @match        https://www.gocomics.com/*
 // @run-at       document-start
 // @grant        none
-// @downloadURL https://github.com/SlimRunner/ScarrleTRain/TamperMonkeyScripts/gocomics.js
-// @updateURL   https://github.com/SlimRunner/ScarrleTRain/TamperMonkeyScripts/gocomics.js
+// @downloadURL https://github.com//ScarrleTRain/TamperMonkeyScripts/raw/main/gocomics.js
+// @updateURL   https://github.com//ScarrleTRain/TamperMonkeyScripts/raw/main/gocomics.js
 // ==/UserScript==
 
 (function() {
